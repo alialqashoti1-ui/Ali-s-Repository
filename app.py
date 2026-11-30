@@ -9,8 +9,8 @@ import pandas as pd
 import streamlit as st
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = Path(__file__).resolve().parent / "best_regressor.joblib"
-LOADED = joblib.load(BASE_DIR / "best_regressor.joblib")
+MODEL_PATH = Path(__file__).resolve().parent / "deploy_model.joblib"
+LOADED = joblib.load(BASE_DIR / "deploy_model.joblib")
 
 if isinstance(LOADED, dict) and "model" in LOADED:
     MODEL = LOADED["model"]
