@@ -1,0 +1,106 @@
+{
+  "cities": [
+    "Al Daayen",
+    "Al Khor",
+    "Al Rayyan",
+    "Al Shamal",
+    "Al Wakra",
+    "Doha",
+    "Dukhan Highway",
+    "Umm Salal"
+  ],
+  "areas_by_city": {
+    "Al Daayen": [
+      "Al Daayen",
+      "Al Sakhama",
+      "Lusail",
+      "Rawdat Al Hamama",
+      "Umm Qarn"
+    ],
+    "Al Khor": [
+      "Al Khor Community",
+      "Al Khor Villas Project",
+      "Al Thakhira",
+      "Sumaysimah"
+    ],
+    "Al Rayyan": [
+      "Abu Hamour",
+      "Abu Nakhla",
+      "Abu Sidra",
+      "Ain Khaled",
+      "Al Aziziyah",
+      "Al Gharrafa",
+      "Al Luqta",
+      "Al Maamoura",
+      "Al Murrah",
+      "Al Rayyan",
+      "Al Soudan",
+      "Al Waab",
+      "AlMuraikh",
+      "Bani Hajer",
+      "Beverly Hills Al Rayyan",
+      "Izghawa",
+      "Muaither Area",
+      "Old Al Rayyan",
+      "Old Industrial Area"
+    ],
+    "Al Shamal": [
+      "Al Ruwais",
+      "Madinat Al Shamal",
+      "Umm Abirieh",
+      "Umm Al Amad"
+    ],
+    "Al Wakra": [
+      "Al Wakrah",
+      "Al Wukair",
+      "Birkat Al Awamer",
+      "Ezdan Village"
+    ],
+    "Doha": [
+      "Airport Area",
+      "Al Bidaa",
+      "Al Dafna",
+      "Al Duhail",
+      "Al Hilal",
+      "Al Hitmi",
+      "Al Mansoura",
+      "Al Markhiya",
+      "Al Messila",
+      "Al Mirqab Al Jadeed",
+      "Al Muntazah",
+      "Al Nasr",
+      "Al Nuaija",
+      "Al Sadd",
+      "Al Thumama",
+      "D-Ring",
+      "Diplomatic Area",
+      "Fereej Abdul Aziz",
+      "Fereej Bin Mahmoud",
+      "Fereej Bin Omran",
+      "Hazm Al Markhiya",
+      "Madinat Khalifa",
+      "Najma",
+      "New Doha",
+      "Old Airport Road",
+      "Onaiza",
+      "Ras Abu Aboud",
+      "Rawdat Al Matar",
+      "Salata",
+      "Salwa Road",
+      "The Pearl Island",
+      "Umm Ghuwailina",
+      "Wadi Al Sail",
+      "West Bay",
+      "West Bay Lagoon"
+    ],
+    "Dukhan Highway": [
+      "Ash-Shahaniyah"
+    ],
+    "Umm Salal": [
+      "Al Kharaitiyat",
+      "Al Kheesa",
+      "Umm Salal Ali",
+      "Umm Salal City"
+    ]
+  }
+}
